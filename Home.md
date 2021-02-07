@@ -75,4 +75,3 @@ CTO.addReport(seB);
 CTO.addReport(seC); 
 System.out.println(CTO.getTeamStatus());
 ```
-
